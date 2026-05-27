@@ -1,1 +1,1 @@
-# BlightPurge
+# Blight-Purge
